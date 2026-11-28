@@ -11,6 +11,7 @@ window.INVITACION = {
   fechaTexto: "Sábado 19 de diciembre de 2026",
   hora: "6:00 p. m.",
   salon: "Hotel Summit Rainforest",
+  sala: "Sala Corotú",
   direccion: "Av. Omar Torrijos Herrera",
   mapa: "https://maps.app.goo.gl/JV9LWWvJnx4VzZSX7",
   vestimenta: "Formal",

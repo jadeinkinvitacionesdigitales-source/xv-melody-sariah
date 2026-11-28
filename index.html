@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f6d6dc">
 <title>Mis XV Años · Melody Sariah</title>
-<meta name="description" content="Sábado 19 de diciembre de 2026 · 6:00 p. m. · Hotel Summit Rainforest, Panamá. ¡Acompáñame en una noche mágica!">
+<meta name="description" content="Sábado 19 de diciembre de 2026 · 6:00 p. m. · Hotel Summit Rainforest, Sala Corotú. ¡Acompáñame en una noche mágica!">
 <!-- Vista previa al compartir por WhatsApp -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mis XV Años · Melody Sariah">
-<meta property="og:description" content="Sábado 19 de diciembre de 2026 · 6:00 p. m. · Hotel Summit Rainforest, Panamá. ¡Acompáñame en una noche mágica!">
+<meta property="og:description" content="Sábado 19 de diciembre de 2026 · 6:00 p. m. · Hotel Summit Rainforest, Sala Corotú. ¡Acompáñame en una noche mágica!">
 <meta property="og:image" content="https://jadeinkinvitacionesdigitales-source.github.io/xv-melody-sariah/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-<script src="config.js?v=4"></script>
+<script src="config.js?v=5"></script>
 <style>
 :root{
   --rosa:#f6d6dc; --rosa2:#eab3c0; --rosa3:#d97f97; --fucsia:#c2577a; --vino:#7a2f48;
@@ -307,7 +307,7 @@ footer{text-align:center;padding:.5rem 0 2rem;font-family:"Cinzel",serif;font-si
     <div class="arco-bg fade-bg">
       <svg class="deco" style="margin-top:0"><use href="#deco"/></svg>
       <p class="cuerpo" data-campo="texto"></p>
-      <p class="sub" style="margin-top:1.2rem">MIS PADRES</p>
+      <p class="sub" style="margin-top:1.2rem">MIS ABUELOS</p>
       <p class="cursiva" style="font-size:2.2rem;color:var(--vino);margin:0" data-campo="anfitriones"></p>
     </div>
     <div class="dos">
@@ -376,7 +376,7 @@ footer{text-align:center;padding:.5rem 0 2rem;font-family:"Cinzel",serif;font-si
         <div class="sep"></div>
         <div class="dato">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="k">LUGAR</span><span class="v" data-campo="salon"></span><span class="v2" data-campo="direccion"></span>
+          <span class="k">LUGAR</span><span class="v" data-campo="salon"></span><span class="v" data-campo="sala" style="font-size:1rem"></span><span class="v2" data-campo="direccion"></span>
         </div>
       </div>
     </div>
@@ -523,7 +523,7 @@ footer{text-align:center;padding:.5rem 0 2rem;font-family:"Cinzel",serif;font-si
     +"&text="+encodeURIComponent("XV Años de "+C.nombre)
     +"&dates="+gcal(ini)+"/"+gcal(fin)
     +"&details="+encodeURIComponent("Código de vestimenta: "+C.vestimenta)
-    +"&location="+encodeURIComponent(C.salon+", "+C.direccion+", Panamá");
+    +"&location="+encodeURIComponent(C.salon+(C.sala?", "+C.sala:"")+", "+C.direccion+", Panamá");
 
   // ---- pase personal: ?n=Nombre&p=2 ----
   const ps = new URLSearchParams(location.search);
